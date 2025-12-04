@@ -1,0 +1,292 @@
+{
+  "appgroup_id": "68c05beb9e8e37506c131a4e",
+  "appgroup_name": "Spielplatz-Defekt-Management",
+  "apps": {
+    "spielplatz_registrierung": {
+      "app_id": "68c05bae2b8cd5e316b91d4e",
+      "name": "Spielplatz-Registrierung",
+      "controls": {
+        "spielplatz_name": {
+          "identifier": "spielplatz_name",
+          "label": "Name des Spielplatzes",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "strasse": {
+          "identifier": "strasse",
+          "label": "Stra\u00dfe",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "hausnummer": {
+          "identifier": "hausnummer",
+          "label": "Hausnummer",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "postleitzahl": {
+          "identifier": "postleitzahl",
+          "label": "Postleitzahl",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "stadt": {
+          "identifier": "stadt",
+          "label": "Stadt",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "standort": {
+          "identifier": "standort",
+          "label": "Genaue Position",
+          "type": "geo",
+          "subtype": null,
+          "fulltype": "geo"
+        },
+        "ansprechpartner_vorname": {
+          "identifier": "ansprechpartner_vorname",
+          "label": "Vorname Ansprechpartner",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "ansprechpartner_nachname": {
+          "identifier": "ansprechpartner_nachname",
+          "label": "Nachname Ansprechpartner",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "telefon": {
+          "identifier": "telefon",
+          "label": "Telefonnummer",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel"
+        },
+        "email": {
+          "identifier": "email",
+          "label": "E-Mail-Adresse",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email"
+        },
+        "beschreibung": {
+          "identifier": "beschreibung",
+          "label": "Beschreibung des Spielplatzes",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        }
+      }
+    },
+    "defekt_berichte": {
+      "app_id": "68c05bba51b46f1aa404de28",
+      "name": "Defekt-Berichte",
+      "controls": {
+        "betroffener_spielplatz": {
+          "identifier": "betroffener_spielplatz",
+          "label": "Spielplatz",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/68c05bae2b8cd5e316b91d4e"
+        },
+        "geraet_typ": {
+          "identifier": "geraet_typ",
+          "label": "Art des Spielger\u00e4ts",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "schaukel": "Schaukel",
+            "rutsche": "Rutsche",
+            "klettergeruest": "Kletterger\u00fcst",
+            "wippe": "Wippe",
+            "sandkasten": "Sandkasten",
+            "karussell": "Karussell",
+            "federwippe": "Federwippe",
+            "balancierbalken": "Balancierbalken",
+            "seilbahn": "Seilbahn",
+            "sonstiges": "Sonstiges"
+          }
+        },
+        "defekt_beschreibung": {
+          "identifier": "defekt_beschreibung",
+          "label": "Beschreibung des Defekts",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "schweregrad": {
+          "identifier": "schweregrad",
+          "label": "Schweregrad",
+          "type": "lookup",
+          "subtype": "radio",
+          "fulltype": "lookup/radio",
+          "lookup_data": {
+            "niedrig": "Niedrig - Kosmetischer Schaden",
+            "mittel": "Mittel - Funktionseinschr\u00e4nkung",
+            "hoch": "Hoch - Sicherheitsrisiko",
+            "kritisch": "Kritisch - Akute Gefahr"
+          }
+        },
+        "defekt_foto": {
+          "identifier": "defekt_foto",
+          "label": "Foto des Defekts",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file"
+        },
+        "meldedatum": {
+          "identifier": "meldedatum",
+          "label": "Datum der Meldung",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute"
+        },
+        "melder_vorname": {
+          "identifier": "melder_vorname",
+          "label": "Vorname des Melders",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "melder_nachname": {
+          "identifier": "melder_nachname",
+          "label": "Nachname des Melders",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "melder_telefon": {
+          "identifier": "melder_telefon",
+          "label": "Telefonnummer des Melders",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel"
+        },
+        "melder_email": {
+          "identifier": "melder_email",
+          "label": "E-Mail-Adresse des Melders",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email"
+        },
+        "status": {
+          "identifier": "status",
+          "label": "Bearbeitungsstatus",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "neu": "Neu gemeldet",
+            "bearbeitung": "In Bearbeitung",
+            "reparatur": "Reparatur beauftragt",
+            "abgeschlossen": "Abgeschlossen"
+          }
+        }
+      }
+    },
+    "defekt_meldung": {
+      "app_id": "68c05bbab557bec2ad9ea8ec",
+      "name": "Defekt-Meldung",
+      "controls": {
+        "spielplatz": {
+          "identifier": "spielplatz",
+          "label": "Betroffener Spielplatz",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/68c05bae2b8cd5e316b91d4e"
+        },
+        "spielgeraet": {
+          "identifier": "spielgeraet",
+          "label": "Spielger\u00e4t",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "schaukel": "Schaukel",
+            "rutsche": "Rutsche",
+            "klettergeruest": "Kletterger\u00fcst",
+            "wippe": "Wippe",
+            "sandkasten": "Sandkasten",
+            "karussell": "Karussell",
+            "federwippe": "Federwippe",
+            "balancierbalken": "Balancierbalken",
+            "seilbahn": "Seilbahn",
+            "sonstiges": "Sonstiges"
+          }
+        },
+        "problem_beschreibung": {
+          "identifier": "problem_beschreibung",
+          "label": "Was ist das Problem?",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "gefahr_einschaetzung": {
+          "identifier": "gefahr_einschaetzung",
+          "label": "Wie gef\u00e4hrlich ist der Defekt?",
+          "type": "lookup",
+          "subtype": "radio",
+          "fulltype": "lookup/radio",
+          "lookup_data": {
+            "ungefaehrlich": "Nicht gef\u00e4hrlich - nur ein Sch\u00f6nheitsfehler",
+            "problematisch": "Etwas problematisch - Ger\u00e4t funktioniert nicht richtig",
+            "gefaehrlich": "Gef\u00e4hrlich - Verletzungsgefahr m\u00f6glich",
+            "sehr_gefaehrlich": "Sehr gef\u00e4hrlich - sofortige Sperrung n\u00f6tig"
+          }
+        },
+        "foto_defekt": {
+          "identifier": "foto_defekt",
+          "label": "Foto vom Defekt (optional)",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file"
+        },
+        "vorname": {
+          "identifier": "vorname",
+          "label": "Ihr Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "nachname": {
+          "identifier": "nachname",
+          "label": "Ihr Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "telefonnummer": {
+          "identifier": "telefonnummer",
+          "label": "Ihre Telefonnummer (optional)",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel"
+        },
+        "email_adresse": {
+          "identifier": "email_adresse",
+          "label": "Ihre E-Mail-Adresse (optional)",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email"
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Spielplatz-Registrierung",
+      "Defekt-Berichte",
+      "Defekt-Meldung"
+    ]
+  }
+}
